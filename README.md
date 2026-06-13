@@ -7,18 +7,26 @@
 
 ---
 
-## 🌍 Open Source Contribution — Processing Foundation
-
-I participated in the **[Processing Foundation](https://github.com/processing/processing4)** open source program on the project:
+## ## 🌍 Open Source Contribution — Processing Foundation
 
 ### 🧪 Extend Tests in Processing4
+**Organization:** [Processing Foundation](https://processing.org/) &nbsp;|&nbsp; **Repo:** [processing/processing4](https://github.com/processing/processing4)
 
-> Worked on extending the testing ecosystem for [Processing4](https://github.com/processing/processing4) to include unit tests, integration tests, end-to-end tests, and visual regression tests — ensuring fewer regressions as the codebase evolves.
+Worked on extending the testing ecosystem for Processing4 — adding unit tests, 
+integration tests, and visual regression tests to ensure fewer regressions in CI/CD.
 
-- 📌 **Focus:** Extending existing test infrastructure in Java for CI/CD pipelines
-- 🛠️ **Skills used:** Java, Git/GitHub, test writing, Processing
-- ⏱️ **Project size:** 175H — Medium/Hard
+#### 🔀 Pull Requests
+| PR | Title | Status |
+|----|-------|--------|
+| [#1463](https://github.com/processing/processing4/pull/1463) | Add OVERLAY, HARD_LIGHT, SOFT_LIGHT blend modes to PImageTest | ✅ Merged |
+| [#1452](https://github.com/processing/processing4/pull/1452) | Fix fullscreen_export.expected test values | 🟡 Open |
+| [#1469](https://github.com/processing/processing4/pull/1469) | Fix French keyboard comment/uncomment shortcut for all platforms | 🔴 Closed |
+| [#1460](https://github.com/processing/processing4/pull/1460) | WIP: Add visual regression tests | 🔴 Closed |
+
+- 🍴 **Forked repo:** [khuntvidisha13/processing4](https://github.com/khuntvidisha13/processing4)
 - 👩‍🏫 **Mentor:** [Claudine Chen](https://mingness.github.io/)
+- ⏱️ **Project Size:** 175H | Medium/Hard
+- 🛠️ **Skills:** Java · JUnit · Visual Regression Testing · Git/GitHub · Processing
 
 > _Note: Participated as a contributor and submitted a proposal — gained hands-on experience with open source testing workflows._
 
