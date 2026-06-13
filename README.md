@@ -1,11 +1,28 @@
 <h1 align="center">Hi 👋, I'm Vidisha Khunt</h1>
-<h3 align="center">passionate for innovation,A girl trying to figure-out stuff!!</h3>
+<h3 align="center">passionate for innovation, A girl trying to figure-out stuff!!</h3>
 
 - 🌱 I'm currently learning **Spring Boot**
-
 - 🤝 I'm looking for help with **web development project**
-
 - 📫 How to reach me **khuntvidisha@gmail.com**
+
+---
+
+## 🌍 Open Source Contribution — Processing Foundation
+
+I participated in the **[Processing Foundation](https://github.com/processing/processing4)** open source program on the project:
+
+### 🧪 Extend Tests in Processing4
+
+> Worked on extending the testing ecosystem for [Processing4](https://github.com/processing/processing4) to include unit tests, integration tests, end-to-end tests, and visual regression tests — ensuring fewer regressions as the codebase evolves.
+
+- 📌 **Focus:** Extending existing test infrastructure in Java for CI/CD pipelines
+- 🛠️ **Skills used:** Java, Git/GitHub, test writing, Processing
+- ⏱️ **Project size:** 175H — Medium/Hard
+- 👩‍🏫 **Mentor:** [Claudine Chen](https://mingness.github.io/)
+
+> _Note: Participated as a contributor and submitted a proposal — gained hands-on experience with open source testing workflows._
+
+---
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
